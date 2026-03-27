@@ -1,0 +1,24 @@
+@use '../abstracts/variables' as *;
+
+.button {
+  border-radius: 999px;
+  font-weight: 600;
+
+  &--cta {
+    padding: 0.75rem 1.5rem;
+  }
+
+  &--outline {
+    border-width: 1px;
+  }
+}
+
+.btn-primary {
+  --bs-btn-bg: #{$color-primary};
+  --bs-btn-border-color: #{$color-primary};
+  --bs-btn-hover-bg: #{$color-primary-hover};
+  --bs-btn-hover-border-color: #{$color-primary-hover};
+  --bs-btn-active-bg: #8b6318;
+  --bs-btn-active-border-color: #8b6318;
+  --bs-btn-color: #fff;
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+  <rect width="900" height="650" fill="#121417"/>
+  <rect x="70" y="70" width="760" height="510" rx="30" fill="#1a1d22" stroke="#d6a84a"/>
+  <rect x="140" y="140" width="230" height="300" rx="20" fill="#272b31"/>
+  <rect x="410" y="140" width="120" height="300" rx="20" fill="#30343b"/>
+  <rect x="560" y="140" width="190" height="300" rx="20" fill="#272b31"/>
+  <rect x="170" y="470" width="560" height="24" rx="12" fill="#b78628" opacity="0.45"/>
+  <text x="450" y="545" text-anchor="middle" font-size="44" fill="#ffffff" font-family="Georgia, serif">Experiência e identidade visual</text>
+</svg>

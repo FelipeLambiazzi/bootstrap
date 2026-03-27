@@ -1,0 +1,52 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.74)),
+    radial-gradient(circle at top right, rgba(214, 168, 74, 0.18), transparent 30%),
+    linear-gradient(135deg, #101114 0%, #0a0b0d 100%);
+
+  &__content {
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: $radius-lg;
+    padding: 2rem;
+    box-shadow: $shadow-soft;
+  }
+
+  &__badge {
+    margin-bottom: 1rem;
+  }
+
+  &__title {
+    margin-bottom: 1rem;
+    font-size: clamp(2.4rem, 5vw, 4.2rem);
+  }
+
+  &__text {
+    color: $color-text-muted;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  &__card {
+    @include panel-style;
+    padding: 1rem;
+    box-shadow: $shadow-soft;
+  }
+
+  &__visual {
+    border-radius: 1rem;
+  }
+
+  @include mobile {
+    min-height: 90vh;
+
+    &__content {
+      padding: 1.5rem;
+      text-align: center;
+    }
+  }
+}

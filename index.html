@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estilo Livre | Barbearia</title>
+  <meta name="description" content="Barbearia fictícia Estilo Livre com visual moderno, responsivo e desenvolvida com Bootstrap.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top header__navbar">
+      <div class="container">
+        <a class="navbar-brand header__brand" href="#home">
+          <img src="img/logo-estilo-livre.svg" alt="Logo Estilo Livre" class="header__logo">
+          <span class="header__brand-text">Estilo <span class="header__brand-highlight">Livre</span></span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link header__link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link header__link" href="#sobre">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link header__link" href="#servicos">Serviços</a></li>
+            <li class="nav-item"><a class="nav-link header__link" href="#depoimentos">Depoimentos</a></li>
+            <li class="nav-item"><a class="nav-link header__link" href="#contato">Contato</a></li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-primary button button--cta" href="#contato">Agendar horário</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="row align-items-center min-vh-100">
+          <div class="col-lg-7">
+            <div class="hero__content">
+              <span class="badge bg-light text-dark hero__badge">BARBEARIA MODERNA • EXPERIÊNCIA PREMIUM</span>
+              <h1 class="hero__title">Estilo, presença e cuidado em cada detalhe.</h1>
+              <p class="hero__text">
+                Inspirada em referências visuais de barbearias premium, a <strong>Estilo Livre</strong> é uma marca fictícia criada para destacar atendimento de qualidade, ambiente sofisticado e serviços que elevam a autoestima.
+              </p>
+              <div class="hero__actions d-flex flex-column flex-sm-row gap-3">
+                <a href="#servicos" class="btn btn-primary btn-lg button">Ver serviços</a>
+                <a href="#sobre" class="btn btn-outline-light btn-lg button button--outline">Conheça a proposta</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5 d-none d-lg-block">
+            <div class="hero__card">
+              <img src="img/banner-barbearia.svg" alt="Ambiente estilizado da barbearia" class="img-fluid hero__visual">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="about section-space">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <img src="img/sobre-barbearia.svg" alt="Espaço interno da barbearia Estilo Livre" class="img-fluid rounded-4 shadow about__image">
+          </div>
+          <div class="col-lg-6">
+            <span class="section-kicker">✦ Sobre a barbearia</span>
+            <h2 class="section-title">Uma proposta visual inspirada em marcas premium.</h2>
+            <p class="about__lead">
+              A Estilo Livre foi pensada para transmitir sofisticação, confiança e praticidade, com uma estética marcante e responsiva.
+            </p>
+            <p class="about__text">
+              O projeto utiliza Bootstrap para estruturação, componentes prontos e responsividade, enquanto o SCSS organiza as customizações em partials. As classes seguem a metodologia BEM para facilitar manutenção, leitura e escalabilidade do código.
+            </p>
+
+            <div class="about__numbers row g-3">
+              <div class="col-4">
+                <div class="about__number-box text-center">
+                  <h3 class="about__number">+8</h3>
+                  <p class="about__number-label">anos de conceito</p>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="about__number-box text-center">
+                  <h3 class="about__number">+2 mil</h3>
+                  <p class="about__number-label">clientes atendidos</p>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="about__number-box text-center">
+                  <h3 class="about__number">100%</h3>
+                  <p class="about__number-label">estilo e cuidado</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="services section-space">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-kicker">✦ Nossos serviços</span>
+          <h2 class="section-title section-title--center">Escolha o cuidado ideal para o seu visual.</h2>
+          <p class="services__description">Cards com Bootstrap e customizações em SCSS para criar uma apresentação clara, moderna e atrativa.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <article class="card services__card h-100">
+              <div class="card-body services__card-body">
+                <div class="services__icon">✂</div>
+                <h3 class="services__card-title">Corte Masculino</h3>
+                <p class="services__card-text">Cortes modernos e clássicos, alinhados ao seu estilo e formato de rosto.</p>
+                <span class="badge text-bg-warning services__price">A partir de R$ 45</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <article class="card services__card h-100">
+              <div class="card-body services__card-body">
+                <div class="services__icon">🧔</div>
+                <h3 class="services__card-title">Barba Premium</h3>
+                <p class="services__card-text">Modelagem, acabamento e finalização cuidadosa para uma aparência impecável.</p>
+                <span class="badge text-bg-warning services__price">A partir de R$ 35</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <article class="card services__card h-100">
+              <div class="card-body services__card-body">
+                <div class="services__icon">💆</div>
+                <h3 class="services__card-title">Hidratação</h3>
+                <p class="services__card-text">Tratamentos capilares para nutrição, brilho e recuperação dos fios.</p>
+                <span class="badge text-bg-warning services__price">A partir de R$ 30</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <article class="card services__card h-100">
+              <div class="card-body services__card-body">
+                <div class="services__icon">🔥</div>
+                <h3 class="services__card-title">Combo Estilo Livre</h3>
+                <p class="services__card-text">Corte, barba e finalização para uma experiência completa em um só atendimento.</p>
+                <span class="badge text-bg-warning services__price">A partir de R$ 70</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="depoimentos" class="testimonials section-space">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-kicker">✦ Quem conhece recomenda</span>
+          <h2 class="section-title section-title--center">Depoimentos de clientes fictícios.</h2>
+          <p class="testimonials__description">Exemplo de uso do Carousel do Bootstrap com layout adaptado ao tema do projeto.</p>
+        </div>
+
+        <div id="carouselDepoimentos" class="carousel slide testimonials__carousel" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselDepoimentos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselDepoimentos" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselDepoimentos" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="testimonials__box">
+                <img src="img/cliente-1.svg" alt="Cliente fictício Rafael" class="testimonials__avatar">
+                <p class="testimonials__text">“Ambiente incrível, atendimento impecável e visual moderno. Ficou exatamente como eu imaginava.”</p>
+                <h3 class="testimonials__name">Rafael Martins</h3>
+                <span class="testimonials__role">Cliente fictício</span>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="testimonials__box">
+                <img src="img/cliente-2.svg" alt="Cliente fictício Diego" class="testimonials__avatar">
+                <p class="testimonials__text">“Gostei muito da proposta visual do site. Os serviços ficaram bem destacados e fáceis de navegar.”</p>
+                <h3 class="testimonials__name">Diego Almeida</h3>
+                <span class="testimonials__role">Cliente fictício</span>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="testimonials__box">
+                <img src="img/cliente-3.svg" alt="Cliente fictício Bruno" class="testimonials__avatar">
+                <p class="testimonials__text">“A responsividade está muito boa no celular e no desktop. Passa uma imagem premium e organizada.”</p>
+                <h3 class="testimonials__name">Bruno Ferreira</h3>
+                <span class="testimonials__role">Cliente fictício</span>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Próximo</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contact section-space">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-5">
+            <span class="section-kicker">✦ Fale com a barbearia</span>
+            <h2 class="section-title">Entre em contato</h2>
+            <p class="contact__lead">Formulário criado com os componentes do Bootstrap e customizado com SCSS para manter a identidade visual do projeto.</p>
+            <div class="contact__info">
+              <p><strong>Endereço:</strong> Rua do Estilo, 123 — Centro</p>
+              <p><strong>Telefone:</strong> (11) 99999-9999</p>
+              <p><strong>Funcionamento:</strong> Seg a Sáb, das 9h às 20h</p>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="contact__box">
+              <form class="contact__form">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="nome" class="form-label contact__label">Nome</label>
+                    <input type="text" id="nome" class="form-control form-control-lg contact__input" placeholder="Seu nome completo">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label contact__label">E-mail</label>
+                    <input type="email" id="email" class="form-control form-control-lg contact__input" placeholder="seuemail@exemplo.com">
+                  </div>
+                  <div class="col-12">
+                    <label for="mensagem" class="form-label contact__label">Mensagem</label>
+                    <textarea id="mensagem" rows="5" class="form-control form-control-lg contact__input contact__input--textarea" placeholder="Escreva sua mensagem"></textarea>
+                  </div>
+                  <div class="col-12 d-grid d-sm-flex">
+                    <button type="submit" class="btn btn-primary btn-lg button">Enviar mensagem</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <p class="footer__text">© 2026 Estilo Livre — projeto fictício desenvolvido com Bootstrap.</p>
+      <p class="footer__text footer__text--muted">HTML + BEM + SCSS modularizado</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

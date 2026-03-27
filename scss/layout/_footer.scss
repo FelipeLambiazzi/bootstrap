@@ -1,0 +1,29 @@
+@use '../abstracts/variables' as *;
+
+.footer {
+  padding: 1.5rem 0;
+  background: #0a0a0b;
+  border-top: 1px solid $color-border;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  &__text {
+    margin-bottom: 0;
+
+    &--muted {
+      color: $color-text-muted;
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .footer__container {
+    flex-direction: row;
+  }
+}

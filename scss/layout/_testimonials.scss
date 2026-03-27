@@ -1,0 +1,38 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.testimonials {
+  &__description {
+    color: $color-text-muted;
+  }
+
+  &__box {
+    @include panel-style;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+  }
+
+  &__avatar {
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    border: 3px solid rgba(214, 168, 74, 0.45);
+  }
+
+  &__text {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  &__name {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+  }
+
+  &__role {
+    color: $color-text-muted;
+  }
+}

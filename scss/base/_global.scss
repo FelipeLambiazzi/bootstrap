@@ -1,0 +1,33 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+body {
+  font-family: $font-primary;
+  background: linear-gradient(180deg, #111214 0%, #0c0c0d 100%);
+  color: $color-text;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+.navbar-brand {
+  font-family: $font-secondary;
+}
+
+.section-space {
+  @include section-space;
+}
+
+.section-kicker {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: $color-highlight;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}

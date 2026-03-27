@@ -1,0 +1,29 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.contact {
+  background: rgba(255, 255, 255, 0.02);
+
+  &__lead,
+  &__info {
+    color: $color-text-muted;
+  }
+
+  &__box {
+    @include panel-style;
+    padding: 2rem;
+    box-shadow: $shadow-soft;
+  }
+
+  &__input,
+  &__input:focus {
+    background-color: $color-dark;
+    color: $color-text;
+    border-color: rgba(255, 255, 255, 0.12);
+    box-shadow: none;
+  }
+
+  &__input::placeholder {
+    color: rgba(245, 241, 232, 0.5);
+  }
+}

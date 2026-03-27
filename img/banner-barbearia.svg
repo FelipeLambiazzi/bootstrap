@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#0f0f10"/>
+      <stop offset="100%" stop-color="#1d1f24"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#g1)"/>
+  <rect x="80" y="80" width="740" height="540" rx="28" fill="#14161a" stroke="#d6a84a" opacity="0.95"/>
+  <rect x="160" y="150" width="160" height="300" rx="18" fill="#23262d"/>
+  <rect x="370" y="150" width="160" height="300" rx="18" fill="#23262d"/>
+  <rect x="580" y="150" width="160" height="300" rx="18" fill="#23262d"/>
+  <circle cx="240" cy="275" r="54" fill="#b78628" opacity="0.35"/>
+  <circle cx="450" cy="275" r="54" fill="#b78628" opacity="0.35"/>
+  <circle cx="660" cy="275" r="54" fill="#b78628" opacity="0.35"/>
+  <text x="450" y="540" text-anchor="middle" font-size="46" fill="#ffffff" font-family="Georgia, serif">Estilo Livre</text>
+  <text x="450" y="585" text-anchor="middle" font-size="24" fill="#d6a84a" font-family="Arial, sans-serif">Barbearia moderna • ambiente premium</text>
+</svg>

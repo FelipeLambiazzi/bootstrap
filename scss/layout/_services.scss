@@ -1,0 +1,47 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.services {
+  background: rgba(255, 255, 255, 0.02);
+
+  &__description {
+    max-width: 720px;
+    margin: 0 auto;
+    color: $color-text-muted;
+  }
+
+  &__card {
+    @include panel-style;
+    color: $color-text;
+    @include default-transition;
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: $shadow-soft;
+    }
+  }
+
+  &__card-body {
+    padding: 1.5rem;
+  }
+
+  &__icon {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 1rem;
+    border-radius: 50%;
+    background: rgba(214, 168, 74, 0.12);
+    color: $color-highlight;
+    font-size: 1.5rem;
+    @include flex-center;
+  }
+
+  &__card-title {
+    font-size: 1.35rem;
+    margin-bottom: 0.75rem;
+  }
+
+  &__card-text {
+    color: $color-text-muted;
+  }
+}

@@ -1,0 +1,32 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.about {
+  &__lead {
+    font-size: 1.2rem;
+    color: $color-text-muted;
+  }
+
+  &__text {
+    color: $color-text-muted;
+    margin-bottom: 2rem;
+  }
+
+  &__numbers {
+    @include panel-style;
+    padding: 1.5rem;
+  }
+
+  &__number {
+    color: $color-highlight;
+    font-size: 2rem;
+    margin-bottom: 0.25rem;
+  }
+
+  &__number-label {
+    margin-bottom: 0;
+    color: $color-text-muted;
+    font-size: 0.95rem;
+    text-transform: lowercase;
+  }
+}
